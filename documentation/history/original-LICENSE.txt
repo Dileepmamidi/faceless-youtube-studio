@@ -1,0 +1,1 @@
+Original orchestration text and templates are provided under MIT. Third-party tools, repositories, fonts and media remain subject to their own licences. See docs/RIGHTS-AND-SAFETY.md and config/repositories.json.

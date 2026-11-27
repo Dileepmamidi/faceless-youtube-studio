@@ -1,0 +1,17 @@
+{
+  "english": [
+    "Inter",
+    "Noto Sans"
+  ],
+  "telugu": [
+    "Noto Sans Telugu",
+    "Noto Serif Telugu"
+  ],
+  "rules": [
+    "Verify licence before bundling",
+    "Use proper Telugu shaping",
+    "Never split grapheme clusters",
+    "Animate whole Telugu words/phrases/lines",
+    "Test mobile readability and line breaks"
+  ]
+}

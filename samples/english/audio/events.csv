@@ -1,0 +1,8 @@
+﻿scene_id,event_id,visual_event,event_time_s,event_type,importance,anchor_hint,effect_file
+S01,E01,Kicker and number card enter,0.15,entrance,functional,,whoosh-short.wav
+S02,E02,Cut from first footage to second,3.85,transition,functional,,whoosh-short.wav
+S02,E03,Process diagram starts to draw,7.00,ui,functional,,click-soft.wav
+S03,E04,Closing line enters,10.25,entrance,functional,,whoosh-soft.wav
+S03,E05,Credits line and accent rule settle,13.45,ui,decorative,,pop-soft.wav
+S00,E06,Room-air bed (first half),0.00,ambience,decorative,,ambience-air.wav
+S00,E07,Room-air bed (second half),6.50,ambience,decorative,,ambience-air.wav

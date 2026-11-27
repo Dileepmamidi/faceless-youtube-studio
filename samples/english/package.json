@@ -1,0 +1,1 @@
+﻿{ "name": "english-sample", "private": true, "type": "module", "scripts": { "check": "npx hyperframes check", "preview": "npx hyperframes preview", "render": "npx hyperframes render" } }

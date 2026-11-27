@@ -1,0 +1,3 @@
+scene_id,event_id,visual_event,event_time_s,event_type,importance,anchor_hint
+S01,E01,Headline enters,1.20,entrance,functional,
+S01,E02,Number counter lands,3.10,number,functional,

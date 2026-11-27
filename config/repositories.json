@@ -1,0 +1,154 @@
+{
+  "policy": "Catalogue only. Review current README, maintenance, dependencies and exact LICENSE. Ask permission before install. Install only selected compatible tools; pin versions and record manifest. Never run remote scripts without inspection.",
+  "repositories": [
+    {
+      "name": "HyperFrames",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "purpose": "Primary renderer and Claude video workflow",
+      "priority": "recommended"
+    },
+    {
+      "name": "Video Creator Skills",
+      "url": "https://github.com/jdjf39/video-creator-skills",
+      "purpose": "Reference analysis and cinematic editing",
+      "priority": "optional"
+    },
+    {
+      "name": "CraftVideo",
+      "url": "https://github.com/IPedrax/CraftVideo",
+      "purpose": "Topic-to-video workflow",
+      "priority": "optional"
+    },
+    {
+      "name": "Motion Video Director",
+      "url": "https://github.com/Miftahul-Islam-Efaz/Motion-graphics-skill",
+      "purpose": "Motion direction and sound design",
+      "priority": "optional"
+    },
+    {
+      "name": "Claude Video Skills",
+      "url": "https://github.com/faisalfaisu/claude-video-skills",
+      "purpose": "Multiple visual styles",
+      "priority": "optional"
+    },
+    {
+      "name": "Claude Video Editing Skills",
+      "url": "https://github.com/coulditbecoley/claude-video-editing-skills",
+      "purpose": "Long-form and short-form editing",
+      "priority": "optional"
+    },
+    {
+      "name": "DaVinci Resolve Video Editor Skills",
+      "url": "https://github.com/appariciojunior/video-editor-skills",
+      "purpose": "Resolve workflow; reported CC BY-NC 4.0, unsuitable for monetized work absent separate permission",
+      "priority": "optional"
+    },
+    {
+      "name": "FFmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "purpose": "Probe, transcode, mux, audio and encode",
+      "priority": "recommended"
+    },
+    {
+      "name": "GSAP",
+      "url": "https://github.com/greensock/GSAP",
+      "purpose": "Motion timelines; check current commercial terms",
+      "priority": "recommended"
+    },
+    {
+      "name": "WhisperX",
+      "url": "https://github.com/m-bain/whisperX",
+      "purpose": "Word timestamps",
+      "priority": "optional"
+    },
+    {
+      "name": "faster-whisper",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "purpose": "Local transcription",
+      "priority": "optional"
+    },
+    {
+      "name": "OpenCV",
+      "url": "https://github.com/opencv/opencv",
+      "purpose": "Frame analysis",
+      "priority": "optional"
+    },
+    {
+      "name": "MoviePy",
+      "url": "https://github.com/Zulko/moviepy",
+      "purpose": "Simple Python editing",
+      "priority": "optional"
+    },
+    {
+      "name": "Remotion",
+      "url": "https://github.com/remotion-dev/remotion",
+      "purpose": "React video renderer alternative; review commercial licence",
+      "priority": "optional"
+    },
+    {
+      "name": "Motion Canvas",
+      "url": "https://github.com/motion-canvas/motion-canvas",
+      "purpose": "Motion graphics alternative",
+      "priority": "optional"
+    }
+  ],
+  "media_sources": [
+    {
+      "name": "Pexels",
+      "url": "https://www.pexels.com/api/",
+      "purpose": "Stock footage/photos; API and licence check"
+    },
+    {
+      "name": "Pixabay",
+      "url": "https://pixabay.com/api/docs/",
+      "purpose": "Stock footage/photos; API and licence check"
+    },
+    {
+      "name": "Openverse",
+      "url": "https://api.openverse.org/",
+      "purpose": "Creative Commons media; item-level licence check"
+    },
+    {
+      "name": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/",
+      "purpose": "Archival media; file-level licence check"
+    },
+    {
+      "name": "NASA Image Library",
+      "url": "https://images.nasa.gov/",
+      "purpose": "Space/science imagery; third-party rights check"
+    },
+    {
+      "name": "Mixkit",
+      "url": "https://mixkit.co/license/",
+      "purpose": "Footage/SFX; item licence check"
+    },
+    {
+      "name": "Freesound",
+      "url": "https://freesound.org/",
+      "purpose": "Sound effects; exact licence check"
+    }
+  ],
+  "fonts": [
+    {
+      "name": "Noto Sans Telugu",
+      "url": "https://github.com/notofonts/telugu",
+      "purpose": "Telugu sans; verify current SIL OFL"
+    },
+    {
+      "name": "Noto Serif Telugu",
+      "url": "https://github.com/notofonts/telugu",
+      "purpose": "Telugu serif; verify current SIL OFL"
+    },
+    {
+      "name": "Noto Sans",
+      "url": "https://github.com/notofonts/noto-fonts",
+      "purpose": "English/Latin; verify current SIL OFL"
+    },
+    {
+      "name": "Inter",
+      "url": "https://github.com/rsms/inter",
+      "purpose": "English/Latin; verify current SIL OFL"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Topic/intake → hardware preflight → reference analysis → research/claim ledger → script → storyboard/shot list → user or approved stock assets → maps/charts/motion graphics → narration/SFX-only mix → edit → full playback/QA → MP4/project/subtitles/credits delivery.

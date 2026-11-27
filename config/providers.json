@@ -1,0 +1,27 @@
+{
+  "defaults": {
+    "ai_generation": false,
+    "background_music": false,
+    "audio": "narration plus restrained SFX"
+  },
+  "providers": [
+    {
+      "name": "Gemini/Veo",
+      "enabled": false,
+      "permission_required": true,
+      "verify": "API access, region, pricing, retention and rights"
+    },
+    {
+      "name": "ChatGPT image generation",
+      "enabled": false,
+      "permission_required": true,
+      "verify": "Needs supported API/connector or user-mediated handoff; not automatically callable from Claude Code"
+    },
+    {
+      "name": "Other image/video APIs",
+      "enabled": false,
+      "permission_required": true,
+      "verify": "Disclose model, cost, data sent, retention and rights"
+    }
+  ]
+}

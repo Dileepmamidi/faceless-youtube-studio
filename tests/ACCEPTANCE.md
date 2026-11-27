@@ -1,0 +1,13 @@
+# Acceptance checklist
+- [ ] Topic/language/duration/aspect-ratio/footage intake works.
+- [ ] No install or download without approval.
+- [ ] Windows hardware preflight runs and stays local.
+- [ ] HyperFrames helper stops unless user types YES.
+- [ ] Optional repositories are not installed automatically.
+- [ ] No background music by default.
+- [ ] SFX restrained, timed and documented.
+- [ ] Asset download requires approval and item-level licence check.
+- [ ] AI providers disabled by default with cost/data disclosure.
+- [ ] Telugu shaping and mobile line breaks checked.
+- [ ] Reference analysis reports partial access honestly.
+- [ ] Full render playback and QA report required.

@@ -1,0 +1,85 @@
+# ---- Secrets and credentials (never commit) ----
+.env
+.env.*
+!.env.example
+config/.env
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*.json
+service-account*.json
+
+# ---- Tool caches, dependencies, logs ----
+node_modules/
+.cache/
+.tools/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+
+# ---- HyperFrames working data and renders ----
+.hyperframes/
+renders/
+output/
+
+# ---- Browser binaries (the studio reuses an installed browser) ----
+chrome/
+chrome-headless-shell/
+*.crx
+
+# ---- Personal files dropped for the studio: never commit ----
+incoming/*
+!incoming/README.md
+
+# ---- Private video projects live outside the repository ----
+Projects/
+private/
+my-projects/
+
+# ---- Raw and downloaded footage, voice recordings, reference videos ----
+# Folders are kept with .gitkeep, their contents are not committed.
+**/assets/footage/*
+!**/assets/footage/.gitkeep
+**/assets/downloads/*
+**/assets/user-footage/*
+**/voice/*
+!**/voice/.gitkeep
+**/source/*
+!**/source/.gitkeep
+references/videos/
+references/analysis/
+**/exports/drafts/*
+!**/exports/drafts/.gitkeep
+**/exports/final/*
+!**/exports/final/.gitkeep
+
+# ---- Large media, except finished sample videos ----
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.mp3
+*.m4a
+!samples/**/*.mp4
+
+# ---- Sample projects: what IS committed ----
+# the generated narration, its text and its analysis (made with a built-in voice, not a personal recording)
+!samples/**/voice/narration.wav
+!samples/**/voice/narration-text.txt
+!samples/**/voice/analysis/
+
+# ---- Stock footage is never committed, not even inside samples ----
+# (this must come after the rule above that allows finished sample videos)
+samples/**/assets/footage/*
+!samples/**/assets/footage/README.md
+!samples/**/assets/footage/prepare-footage.ps1

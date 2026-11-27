@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      /* Local fonts only (assets/fonts, SIL Open Font License). No Google Fonts requests. */
+      @font-face { font-family: "InterLocal"; src: url("assets/fonts/inter/InterVariable.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: block; }
+      @font-face { font-family: "NotoTeluguLocal"; src: url("assets/fonts/noto-sans-telugu/NotoSansTelugu-VF.ttf") format("truetype"); font-weight: 100 900; font-style: normal; font-display: block; unicode-range: U+0C00-0C7F, U+200C-200D; }
+      :root { --ground: #05070b; --ink: #f4f1ea; --amber: #f2a33a; --teal: #3f8fb5; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); color: var(--ink);
+              font-family: "InterLocal", "NotoTeluguLocal", sans-serif; font-kerning: normal; text-rendering: optimizeLegibility; }
+
+      /* footage: each clip sits in an untimed wrapper that carries the slow camera push */
+      .cam { position: absolute; inset: 0; transform-origin: 38% 60%; will-change: transform; }
+      .cam video { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; }
+      #scrim { position: absolute; inset: 0;
+               background: linear-gradient(90deg, rgba(3,5,9,0.72) 0%, rgba(3,5,9,0.46) 45%, rgba(3,5,9,0.06) 82%),
+                           radial-gradient(ellipse 120% 100% at 50% 50%, rgba(0,0,0,0) 58%, rgba(0,0,0,0.50) 100%),
+                           linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.10)); }
+      #grain { position: absolute; inset: -200px; opacity: 0.07; mix-blend-mode: overlay;
+               background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>");
+               background-size: 300px 300px; }
+
+      .t { position: absolute; left: 140px; }
+      .kicker { font-size: 30px; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: var(--amber); }
+      .src { font-size: 28px; font-weight: 500; color: rgba(244,241,234,0.82); }
+
+      /* beat 1: the number */
+      #k1 { top: 300px; }
+      #big { top: 330px; display: flex; align-items: baseline; font-weight: 900; color: var(--amber); line-height: 1; letter-spacing: -0.03em; }
+      #big .n { font-size: 340px; }
+      #big .s { font-size: 130px; margin-left: 10px; }
+      #lab { top: 700px; font-size: 54px; font-weight: 600; max-width: 1200px; line-height: 1.2; }
+      #src1 { top: 900px; }
+
+      /* beat 2: process */
+      #k2 { top: 300px; }
+      #h2 { top: 350px; font-size: 100px; font-weight: 800; line-height: 1.1; max-width: 1500px; letter-spacing: -0.015em; }
+      #flow { position: absolute; left: 140px; top: 680px; display: flex; align-items: center; gap: 0; }
+      .pill { font-size: 44px; font-weight: 700; letter-spacing: 0.04em; padding: 24px 40px; border: 3px solid var(--amber); border-radius: 18px; background: rgba(5,7,11,0.62); white-space: nowrap; }
+      .pill.last { border-color: var(--teal); }
+      .arrow { position: relative; width: 150px; height: 6px; }
+      .arrow i { position: absolute; left: 0; top: 0; height: 6px; width: 100%; background: var(--amber); border-radius: 3px; transform-origin: left center; }
+      .arrow b { position: absolute; right: -2px; top: -12px; width: 0; height: 0; border-left: 26px solid var(--amber); border-top: 15px solid transparent; border-bottom: 15px solid transparent; opacity: 0; }
+
+      /* beat 3: closing */
+      #h3 { top: 400px; font-size: 118px; font-weight: 800; line-height: 1.1; max-width: 1450px; letter-spacing: -0.02em; }
+      #rule { position: absolute; left: 140px; top: 740px; width: 260px; height: 6px; border-radius: 3px; background: var(--amber); transform-origin: left center; }
+      #cr { top: 940px; }
+
+      #fade { position: absolute; inset: 0; background: #000; opacity: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="14.9" data-width="1920" data-height="1080" data-fps="30">
+      <!-- footage (stock clips prepared with assets/footage/prepare-footage.ps1) -->
+      <div id="camA" class="cam"><video id="vidA" class="clip" src="assets/footage/clip-a-a2.mp4" data-start="0" data-duration="4.8" data-track-index="0" muted playsinline></video></div>
+      <div id="camB" class="cam"><video id="vidB" class="clip" src="assets/footage/clip-b-a1.mp4" data-start="3.7" data-duration="11.2" data-track-index="1" muted playsinline></video></div>
+      <div id="scrim"></div>
+      <div id="grain"></div>
+
+      <!-- beat 1: hook, the ranking -->
+      <div id="k1" class="t kicker">India &middot; Chemicals</div>
+      <div id="big" class="t"><span class="n">6</span><span class="s">th</span></div>
+      <div id="lab" class="t">World ranking among chemicals producers</div>
+      <div id="src1" class="t src">Source: NITI Aayog, chemical industry report (2025)</div>
+
+      <!-- beat 2: from plant to product -->
+      <div id="k2" class="t kicker">From plant to product</div>
+      <div id="h2" class="t">Behind the ranking:<br />industrial plants</div>
+      <div id="flow">
+        <div class="pill" id="p1">Raw material</div>
+        <div class="arrow" id="a1"><i></i><b></b></div>
+        <div class="pill" id="p2">Plant</div>
+        <div class="arrow" id="a2"><i></i><b></b></div>
+        <div class="pill last" id="p3">Everyday products</div>
+      </div>
+
+      <!-- beat 3: closing line and credits -->
+      <div id="h3" class="t">The quiet machinery behind everyday life.</div>
+      <div id="rule"></div>
+      <div id="cr" class="t src">Footage: Bhavesh Mariyappa via Pexels &middot; Voice: built-in Windows voice (Zira)</div>
+
+      <!-- narration and sound effects, mixed and checked in audio/ (see audio/cue-sheet.csv) -->
+      <audio id="mix" class="clip" src="audio/mix.wav" data-start="0" data-duration="14.86" data-track-index="2" data-volume="1"></audio>
+
+      <div id="fade"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const rise = (sel, at, dur = 0.6, y = 22) => tl.fromTo(sel, { opacity: 0, y }, { opacity: 1, y: 0, duration: dur, ease: "power3.out" }, at);
+      const leave = (sel, at, dur = 0.5, y = -18) => tl.fromTo(sel, { opacity: 1, y: 0 }, { opacity: 0, y, duration: dur, ease: "power2.in", immediateRender: false }, at);
+
+      // open from black
+      tl.fromTo("#fade", { opacity: 0.88 }, { opacity: 0, duration: 0.6, ease: "power2.out" }, 0);
+
+      // camera: a slow push on each clip (the footage itself barely moves)
+      tl.fromTo("#camA", { scale: 1, x: 0, y: 0 }, { scale: 1.05, x: -16, y: -8, duration: 4.8, ease: "sine.inOut" }, 0);
+      tl.fromTo("#camB", { scale: 1, x: 0, y: 0 }, { scale: 1.05, x: -20, y: -10, duration: 11.2, ease: "sine.inOut" }, 3.7);
+      tl.fromTo("#grain", { x: 0, y: 0 }, { x: -140, y: 90, duration: 14.9, ease: "steps(90)" }, 0);
+
+      // footage cut: second clip fades in during the pause between the first two sentences
+      tl.fromTo("#camB", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "power1.inOut" }, 3.7);
+      tl.fromTo("#camA", { opacity: 1 }, { opacity: 0, duration: 0.6, ease: "power1.inOut", immediateRender: false }, 4.0);
+
+      // beat 1
+      rise("#k1", 0.15, 0.6, 14);
+      tl.fromTo("#big", { opacity: 0, y: 70, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.7, ease: "power4.out" }, 0.3);
+      rise("#lab", 1.0);
+      rise("#src1", 1.4, 0.5, 10);
+      leave("#k1", 3.35, 0.45, -12); leave("#big", 3.35, 0.55); leave("#lab", 3.4, 0.5); leave("#src1", 3.45, 0.45, -10);
+
+      // beat 2
+      rise("#k2", 4.55, 0.5, 14);
+      rise("#h2", 4.65, 0.7);
+      tl.fromTo("#p1", { opacity: 0, scale: 0.92 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, 7.0);
+      tl.fromTo("#a1 i", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.inOut" }, 7.5);
+      tl.fromTo("#a1 b", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 7.95);
+      tl.fromTo("#p2", { opacity: 0, scale: 0.92 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, 8.1);
+      tl.fromTo("#a2 i", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.inOut" }, 8.7);
+      tl.fromTo("#a2 b", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 9.15);
+      tl.fromTo("#p3", { opacity: 0, scale: 0.92 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, 9.3);
+      leave("#k2", 9.95, 0.45, -12); leave("#h2", 10.0, 0.55);
+      ["#p1", "#a1", "#p2", "#a2", "#p3"].forEach((s, i) => leave(s, 10.0 + i * 0.04, 0.5, -14));
+
+      // beat 3
+      rise("#h3", 10.45, 0.75);
+      tl.fromTo("#rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.inOut" }, 13.45);
+      rise("#cr", 11.5, 0.5, 10);
+
+      // close to black
+      tl.fromTo("#fade", { opacity: 0 }, { opacity: 1, duration: 0.7, ease: "power2.in", immediateRender: false }, 14.2);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

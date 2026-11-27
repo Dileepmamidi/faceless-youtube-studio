@@ -1,0 +1,160 @@
+{
+ "overall": "PASS",
+ "summary": {
+  "PASS": 24,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "loudness": {
+  "integrated_lufs": -14.1,
+  "lra_lu": 1.6,
+  "true_peak_dbtp": -1.5
+ },
+ "results": [
+  {
+   "check": "loudness",
+   "cue": "",
+   "status": "PASS",
+   "detail": "integrated -14.1 LUFS (target -14.0 +/- 1.0)"
+  },
+  {
+   "check": "true-peak",
+   "cue": "",
+   "status": "PASS",
+   "detail": "true peak -1.5 dBTP (ceiling -1.0)"
+  },
+  {
+   "check": "clipping",
+   "cue": "",
+   "status": "PASS",
+   "detail": "0 samples at full scale"
+  },
+  {
+   "check": "limiter",
+   "cue": "",
+   "status": "PASS",
+   "detail": "loudest voice peak -0.0 dBFS before the limiter, -1.5 dBFS after (1.5 dB of limiting)"
+  },
+  {
+   "check": "margin",
+   "cue": "C01",
+   "status": "PASS",
+   "detail": "ambience-air.wav: effect peak -20.2 dBFS, voice peak -0.2 dBFS, margin 20.0 dB (need 18, class ambience)"
+  },
+  {
+   "check": "placement",
+   "cue": "C01",
+   "status": "PASS",
+   "detail": "ambience bed"
+  },
+  {
+   "check": "margin",
+   "cue": "C02",
+   "status": "PASS",
+   "detail": "whoosh-short.wav: effect peak -14.7 dBFS, voice peak -2.8 dBFS, margin 11.9 dB (need 10, class functional)"
+  },
+  {
+   "check": "placement",
+   "cue": "C02",
+   "status": "PASS",
+   "detail": "pause: 0% of the effect overlaps speech"
+  },
+  {
+   "check": "sync",
+   "cue": "C02",
+   "status": "PASS",
+   "detail": "effect onset +0 ms from the cue time (correlation 1.00)"
+  },
+  {
+   "check": "margin",
+   "cue": "C03",
+   "status": "PASS",
+   "detail": "whoosh-short.wav: effect peak -12.7 dBFS, voice peak -1.0 dBFS, margin 11.7 dB (need 10, class functional)"
+  },
+  {
+   "check": "placement",
+   "cue": "C03",
+   "status": "PASS",
+   "detail": "pause: 0% of the effect overlaps speech"
+  },
+  {
+   "check": "sync",
+   "cue": "C03",
+   "status": "PASS",
+   "detail": "effect onset +0 ms from the cue time (correlation 0.84)"
+  },
+  {
+   "check": "margin",
+   "cue": "C04",
+   "status": "PASS",
+   "detail": "ambience-air.wav: effect peak -25.3 dBFS, voice peak -0.2 dBFS, margin 25.1 dB (need 18, class ambience)"
+  },
+  {
+   "check": "placement",
+   "cue": "C04",
+   "status": "PASS",
+   "detail": "ambience bed"
+  },
+  {
+   "check": "margin",
+   "cue": "C05",
+   "status": "PASS",
+   "detail": "click-soft.wav: effect peak -19.9 dBFS, voice peak -2.7 dBFS, margin 17.2 dB (need 16, class decorative)"
+  },
+  {
+   "check": "placement",
+   "cue": "C05",
+   "status": "PASS",
+   "detail": "pause: 0% of the effect overlaps speech"
+  },
+  {
+   "check": "sync",
+   "cue": "C05",
+   "status": "PASS",
+   "detail": "effect onset +0 ms from the cue time (correlation 0.90)"
+  },
+  {
+   "check": "margin",
+   "cue": "C06",
+   "status": "PASS",
+   "detail": "whoosh-soft.wav: effect peak -10.7 dBFS, voice peak -0.0 dBFS, margin 10.7 dB (need 10, class functional)"
+  },
+  {
+   "check": "placement",
+   "cue": "C06",
+   "status": "PASS",
+   "detail": "speech-edge: 9% of the effect overlaps speech"
+  },
+  {
+   "check": "sync",
+   "cue": "C06",
+   "status": "PASS",
+   "detail": "effect onset +0 ms from the cue time (correlation 0.65)"
+  },
+  {
+   "check": "margin",
+   "cue": "C07",
+   "status": "PASS",
+   "detail": "pop-soft.wav: effect peak -18.7 dBFS, voice peak -0.9 dBFS, margin 17.8 dB (need 10, class functional)"
+  },
+  {
+   "check": "placement",
+   "cue": "C07",
+   "status": "PASS",
+   "detail": "speech-edge: 0% of the effect overlaps speech"
+  },
+  {
+   "check": "sync",
+   "cue": "C07",
+   "status": "PASS",
+   "detail": "effect onset +0 ms from the cue time (correlation 0.95)"
+  },
+  {
+   "check": "dropout",
+   "cue": "",
+   "status": "PASS",
+   "detail": "0 speech regions where the mix is more than 3 dB quieter than the voice"
+  }
+ ],
+ "note": "Automated measurement only. Listening review is still required."
+}

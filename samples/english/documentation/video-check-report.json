@@ -1,0 +1,69 @@
+{
+ "file": "english-sample.mp4",
+ "size_bytes": 23441917,
+ "duration_s": 14.9,
+ "loudness": {
+  "integrated_lufs": -14.1,
+  "lra_lu": 1.7,
+  "true_peak_dbtp": -1.5
+ },
+ "overall": "PASS",
+ "summary": {
+  "PASS": 10,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "results": [
+  {
+   "check": "codec",
+   "status": "PASS",
+   "detail": "h264 (expected h264)"
+  },
+  {
+   "check": "resolution",
+   "status": "PASS",
+   "detail": "1920x1080 (expected 1920x1080)"
+  },
+  {
+   "check": "frame rate",
+   "status": "PASS",
+   "detail": "30.000 fps (expected 30.0)"
+  },
+  {
+   "check": "pixel format",
+   "status": "PASS",
+   "detail": "yuv420p (expected yuv420p)"
+  },
+  {
+   "check": "duration",
+   "status": "PASS",
+   "detail": "14.900 s (expected 14.9 +/- 0.1)"
+  },
+  {
+   "check": "audio stream",
+   "status": "PASS",
+   "detail": "1 audio stream(s): aac 48000 Hz"
+  },
+  {
+   "check": "black frames",
+   "status": "PASS",
+   "detail": "0 black segment(s); 0 outside the first and last 1.5 s"
+  },
+  {
+   "check": "frozen frames",
+   "status": "PASS",
+   "detail": "0 frozen segment(s)"
+  },
+  {
+   "check": "true peak",
+   "status": "PASS",
+   "detail": "-1.5 dBTP (ceiling -1.0)"
+  },
+  {
+   "check": "loudness",
+   "status": "PASS",
+   "detail": "-14.1 LUFS (no target set)"
+  }
+ ],
+ "note": "Automated checks only. Watching and listening review is separate."
+}

@@ -1,0 +1,1 @@
+cue_id,scene_id,event_id,visual_event,event_time_s,cue_time_s,duration_s,effect_file,fade_in_ms,fade_out_ms,gain_db,nearby_voice_dbfs,voice_state,ducking,snap_note

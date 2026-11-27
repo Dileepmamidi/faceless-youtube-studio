@@ -1,0 +1,8 @@
+cue_id,scene_id,event_id,visual_event,event_time_s,cue_time_s,duration_s,effect_file,fade_in_ms,fade_out_ms,gain_db,nearby_voice_dbfs,voice_state,ducking,snap_note
+C01,S00,E06,Room-air bed (first half),0.000,0.000,8.000,ambience-air.wav,800,1200,-17.5,-3.5,bed,strong -6,ambience bed: kept at its event time and ducked under speech
+C02,S01,E01,Kicker and number card enter,0.150,0.150,0.450,whoosh-short.wav,20,120,-11.8,-5.8,pause,none,kept at event time
+C03,S02,E02,Cut from first footage to second,3.850,3.850,0.450,whoosh-short.wav,20,120,-10.3,-4.3,pause,none,moved into a pause
+C04,S00,E07,Room-air bed (second half),6.500,6.500,8.000,ambience-air.wav,800,1200,-17.5,-3.5,bed,strong -6,ambience bed: kept at its event time and ducked under speech
+C05,S02,E03,Process diagram starts to draw,7.000,7.000,0.060,click-soft.wav,2,15,-18.0,-6.0,pause,none,moved into a pause
+C06,S03,E04,Closing line enters,10.250,10.200,0.900,whoosh-soft.wav,30,200,-9.3,-3.3,speech-edge,light -4,moved into a pause (moved -0.05 s)
+C07,S03,E05,Credits line and accent rule settle,13.450,13.450,0.140,pop-soft.wav,3,40,-16.2,-4.2,speech-edge,light -4,kept at event time
